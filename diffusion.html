@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Diffusion & World Distribution | The Way Through the Land</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Serif+TC:wght@400;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add("js");</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Noto+Serif+TC:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -25,6 +26,7 @@
 <li><a href="works-cited.html">Works Cited</a></li>
     </ol></nav>
   </div>
+  <div class="progress" aria-hidden="true"></div>
 </header>
 <main>
 <header class="page-head">
@@ -52,14 +54,14 @@
       </ul>
       <h4>Historical routes (dashed)</h4>
       <ul>
-        <li><span class="swatch-line" style="border-color:#9e3324"></span>Hierarchical diffusion</li>
-        <li><span class="swatch-line" style="border-color:#2f5d8a"></span>Relocation diffusion</li>
-        <li><span class="swatch-line" style="border-color:#5b7f3a"></span>Stimulus diffusion</li>
+        <li><span class="swatch-line hier"></span>Hierarchical diffusion</li>
+        <li><span class="swatch-line reloc"></span>Relocation diffusion</li>
+        <li><span class="swatch-line stim"></span>Stimulus diffusion</li>
       </ul>
       <h4>Today (shaded)</h4>
       <ul>
-        <li><span class="swatch-area" style="background:rgba(63,94,85,.55)"></span>Major area of practice</li>
-        <li><span class="swatch-area" style="background:rgba(63,94,85,.22)"></span>Smaller communities</li>
+        <li><span class="swatch-area strong"></span>Major area of practice</li>
+        <li><span class="swatch-area light"></span>Smaller communities</li>
       </ul>
       <div class="info-panel" id="info" aria-live="polite">
         <span class="type">Select a place</span>
@@ -91,11 +93,8 @@
 <a class="next" href="language.html"><span>Next</span><strong>Language & Cultural Identity</strong></a>
 </nav>
 </main>
-<footer class="site-foot">A student exhibit for the Unit 3 "Culture in the Landscape" project. Image credits appear under each picture and on the <a href="works-cited.html">Works Cited</a> page.</footer>
-<script>
-  const t = document.querySelector('.nav-toggle'), n = document.getElementById('site-nav');
-  t.addEventListener('click', () => { const o = n.classList.toggle('open'); t.setAttribute('aria-expanded', o); });
-</script>
+<footer class="site-foot">A student exhibit for the Unit 3 "Culture in the Landscape" project. Image credits appear under each picture and on the <a href="works-cited.html">Works Cited</a> page. Motion effects inspired by <a href="https://github.com/DavidHDev/vue-bits">vue-bits</a> by DavidHDev (MIT).</footer>
+<script src="motion.js"></script>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 <script src="world.js"></script>
 <script src="map.js"></script>

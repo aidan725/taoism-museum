@@ -1,12 +1,17 @@
 // Interactive diffusion map for Gallery 5.
 (function () {
-  const COLORS = { hier: "#9e3324", reloc: "#2f5d8a", stim: "#5b7f3a", today: "#3f5e55", ink: "#1d1b18" };
+  const cssVar = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+  const COLORS = {
+    hier: cssVar("--accent"), reloc: cssVar("--route-blue"), stim: cssVar("--route-green"),
+    today: cssVar("--jade"), ink: cssVar("--text"), paper: cssVar("--bg"),
+    land: cssVar("--bg"), landEdge: cssVar("--border"), sea: cssVar("--surface-alt"),
+  };
   const TYPE_NAME = { hier: "Hierarchical diffusion", reloc: "Relocation diffusion", stim: "Stimulus diffusion" };
 
   const map = L.map("map", { scrollWheelZoom: false, minZoom: 1, zoomSnap: 0.25, maxBounds: [[-70, -60], [80, 330]] });
   map.attributionControl.addAttribution("Country outlines: Natural Earth");
-  map.getContainer().style.background = "#dfe3df";
-  const land = { color: "#b9ae97", weight: 0.8, fillColor: "#f4efe3", fillOpacity: 1, interactive: false };
+  map.getContainer().style.background = COLORS.sea;
+  const land = { color: COLORS.landEdge, weight: 0.8, fillColor: COLORS.land, fillOpacity: 1, interactive: false };
   L.geoJSON(window.WORLD, { style: land }).addTo(map);
   // Second copy shifted east so North America sits across the Pacific from Asia.
   L.geoJSON(window.WORLD, { style: land, coordsToLatLng: c => L.latLng(c[1], c[0] + 360) }).addTo(map);
@@ -90,7 +95,7 @@
     const pts = curve(r.a, r.b, r.bend);
     const line = L.polyline(pts, { color: COLORS[r.k], weight: 3, dashArray: "7 6", opacity: 0.95 }).addTo(map);
     // Wider invisible line makes the route easier to click.
-    L.polyline(pts, { color: "#000", weight: 14, opacity: 0 }).addTo(map)
+    L.polyline(pts, { color: COLORS.ink, weight: 14, opacity: 0 }).addTo(map)
       .on("click", () => show(TYPE_NAME[r.k], r.t, r.d));
     arrowhead(pts, COLORS[r.k]).addTo(map);
     line.bindTooltip(r.label, { permanent: true, direction: "center", className: "route-label" });
@@ -125,7 +130,7 @@
       radius: p.hearth ? 8 : 6,
       color: p.hearth ? COLORS.hier : COLORS.ink,
       weight: 2,
-      fillColor: p.hearth ? COLORS.hier : "#f4efe3",
+      fillColor: p.hearth ? COLORS.hier : COLORS.paper,
       fillOpacity: 1,
     }).addTo(map);
     m.bindTooltip(p.n, { permanent: true, direction: p.dir, offset: { left: [-8, 0], right: [8, 0], top: [0, -6], bottom: [0, 6] }[p.dir], className: "place-label" });
@@ -136,11 +141,10 @@
   const ViewControl = L.Control.extend({
     options: { position: "topright" },
     onAdd() {
-      const div = L.DomUtil.create("div", "leaflet-bar");
-      div.style.background = "#fbf8f1";
+      const div = L.DomUtil.create("div", "leaflet-bar view-toggle");
       div.innerHTML =
-        '<a href="#" role="button" style="width:auto;padding:0 8px;font-size:12px" data-v="asia">East Asia</a>' +
-        '<a href="#" role="button" style="width:auto;padding:0 8px;font-size:12px" data-v="world">World</a>';
+        '<a href="#" role="button" data-v="asia">East Asia</a>' +
+        '<a href="#" role="button" data-v="world">World</a>';
       L.DomEvent.disableClickPropagation(div);
       div.addEventListener("click", e => {
         e.preventDefault();

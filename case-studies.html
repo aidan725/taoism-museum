@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Case Studies | The Way Through the Land</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Serif+TC:wght@400;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add("js");</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Noto+Serif+TC:wght@400;600&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="style.css">
 </head>
@@ -25,6 +26,7 @@
 <li><a href="works-cited.html">Works Cited</a></li>
     </ol></nav>
   </div>
+  <div class="progress" aria-hidden="true"></div>
 </header>
 <main>
 <header class="page-head">
@@ -38,18 +40,18 @@
 <div class="prose">
 
 <div class="compare">
-  <article>
+  <figure>
     <h3>Wudang Mountains</h3>
     <p class="where">Hubei Province, China · rural mountains</p>
     <img src="images/wudang-zixiao-a.jpg" alt="Stone stairs through forest up to a temple gate at Wudang">
     <figcaption><span class="fig">Fig. 10</span>Stairway at Purple Cloud Palace.<span class="credit">Photo: liuzr99, CC BY-SA 2.0, via Wikimedia Commons.</span></figcaption>
-  </article>
-  <article>
+  </figure>
+  <figure>
     <h3>Xingtian Temple</h3>
     <p class="where">Taipei, Taiwan · dense city</p>
     <img src="images/xingtian-a.jpg" alt="Aerial view of Xingtian Temple surrounded by city streets, buses, and apartment towers in Taipei">
     <figcaption><span class="fig">Fig. 11</span>Xingtian Temple seen from above, surrounded by Taipei streets.<span class="credit">Photo: Liang SK, CC BY-SA 2.0, via Wikimedia Commons.</span></figcaption>
-  </article>
+  </figure>
 </div>
 
 <table class="side-by-side">
@@ -77,11 +79,8 @@
 <a class="next" href="artifact.html"><span>Next</span><strong>The Artifact</strong></a>
 </nav>
 </main>
-<footer class="site-foot">A student exhibit for the Unit 3 "Culture in the Landscape" project. Image credits appear under each picture and on the <a href="works-cited.html">Works Cited</a> page.</footer>
-<script>
-  const t = document.querySelector('.nav-toggle'), n = document.getElementById('site-nav');
-  t.addEventListener('click', () => { const o = n.classList.toggle('open'); t.setAttribute('aria-expanded', o); });
-</script>
+<footer class="site-foot">A student exhibit for the Unit 3 "Culture in the Landscape" project. Image credits appear under each picture and on the <a href="works-cited.html">Works Cited</a> page. Motion effects inspired by <a href="https://github.com/DavidHDev/vue-bits">vue-bits</a> by DavidHDev (MIT).</footer>
+<script src="motion.js"></script>
 
 </body>
 </html>
