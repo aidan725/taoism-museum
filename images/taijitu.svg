@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-110 -110 220 220" role="img" aria-label="Taijitu (yin-yang) symbol">
+<circle r="100" fill="#f4efe3" stroke="#1d1b18" stroke-width="3"/>
+<path d="M0,-100 A100,100 0 0,1 0,100 A50,50 0 0,1 0,0 A50,50 0 0,0 0,-100 Z" fill="#1d1b18"/>
+<circle cy="-50" r="14" fill="#1d1b18"/><circle cy="50" r="14" fill="#f4efe3"/>
+</svg>

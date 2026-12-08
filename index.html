@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | The Way Through the Land</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Serif+TC:wght@400;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="brand" href="index.html"><span class="seal">道</span><span class="brand-name">The Way Through the Land <em>· Taoism</em></span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Sections</button>
+    <nav class="nav" id="site-nav" aria-label="Exhibit sections"><ol>
+<li><a href="origins.html"><span class="num">1</span>Origins</a></li>
+<li><a href="beliefs.html"><span class="num">2</span>Beliefs</a></li>
+<li><a href="landscape.html"><span class="num">3</span>Landscape</a></li>
+<li><a href="symbols.html"><span class="num">4</span>Symbols</a></li>
+<li><a href="diffusion.html"><span class="num">5</span>Diffusion</a></li>
+<li><a href="language.html"><span class="num">6</span>Language</a></li>
+<li><a href="case-studies.html">Case Studies</a></li>
+<li><a href="artifact.html">Artifact</a></li>
+<li><a href="works-cited.html">Works Cited</a></li>
+    </ol></nav>
+  </div>
+</header>
+<main>
+
+<section class="hero">
+  <div>
+    <p class="kicker">A digital exhibit · Culture in the Landscape</p>
+    <h1>The Way <em>Through</em> the Land</h1>
+    <p class="question">How does the Taoist idea of living in harmony with nature shape the places where people worship?</p>
+    <p class="byline">Curated by <span class="todo">[Your name]</span></p>
+  </div>
+  <figure>
+    <img src="images/wudang-zixiao-b.jpg" alt="Purple Cloud Palace, a red-walled Taoist temple with green tile roofs, set against a forested mountain slope in the Wudang Mountains">
+    <figcaption><span class="fig">Fig. 1</span>Purple Cloud Palace in the Wudang Mountains, Hubei, China. The temple sits on terraces cut into the slope, with the forest rising behind it.<span class="credit">Photo: Gisling, CC BY 3.0, via Wikimedia Commons.</span></figcaption>
+  </figure>
+</section>
+
+<section class="intro" aria-labelledby="intro-h">
+  <h2 id="intro-h">Curator's introduction</h2>
+  <div>
+    <p>Taoism teaches people to live in step with the Dao, the natural Way of the universe. This exhibit asks how that idea shapes real places. You will find it in mountain temples built to follow the land, in symbols hung over doorways, and in old words written on temple gates.</p>
+    <p>Taoism began in China more than 2,000 years ago. Emperors, priests, and migrants later carried it to Korea, Taiwan, and Southeast Asia. As you walk through the six galleries, watch for two patterns. Taoist sites tend to fit into nature instead of standing apart from it. And the tradition changes as it moves, but its Classical Chinese texts and its symbols stay easy to recognize.</p>
+    <p class="sign">Start anywhere. The map in Gallery 5 ties the story together.</p>
+  </div>
+</section>
+
+<section class="galleries" aria-labelledby="gal-h">
+  <h2 id="gal-h">The six galleries</h2>
+  <ol class="gallery-list">
+    <li><a href="origins.html"><span class="n">01</span><span class="h">源</span><span class="t">Origins &amp; Classification</span><span class="d">Where and when Taoism began, and what kind of religion it is.</span></a></li>
+    <li><a href="beliefs.html"><span class="n">02</span><span class="h">道</span><span class="t">Beliefs &amp; Lived Traditions</span><span class="d">Core teachings, sacred texts, festivals, and the two main branches.</span></a></li>
+    <li><a href="landscape.html"><span class="n">03</span><span class="h">山</span><span class="t">Cultural Landscape</span><span class="d">How the Wudang Mountains temples follow the shape of the land.</span></a></li>
+    <li><a href="symbols.html"><span class="n">04</span><span class="h">象</span><span class="t">Symbols &amp; Meaning</span><span class="d">The yin-yang and the eight trigrams, and how one ended up on a flag.</span></a></li>
+    <li><a href="diffusion.html"><span class="n">05</span><span class="h">流</span><span class="t">Diffusion &amp; Distribution</span><span class="d">An interactive map of how Taoism spread and where it is practiced today.</span></a></li>
+    <li><a href="language.html"><span class="n">06</span><span class="h">言</span><span class="t">Language &amp; Identity</span><span class="d">Classical Chinese, everyday speech, and words on a Beijing temple gate.</span></a></li>
+  </ol>
+  <p class="also"><a href="case-studies.html">Case studies: Wudang and Taipei →</a> <a href="artifact.html">The student-made artifact →</a> <a href="works-cited.html">Works Cited →</a></p>
+</section>
+
+<nav class="pager" aria-label="Previous and next">
+<a class="next" href="origins.html"><span>Next</span><strong>Origins & Classification</strong></a>
+</nav>
+</main>
+<footer class="site-foot">A student exhibit for the Unit 3 "Culture in the Landscape" project. Image credits appear under each picture and on the <a href="works-cited.html">Works Cited</a> page.</footer>
+<script>
+  const t = document.querySelector('.nav-toggle'), n = document.getElementById('site-nav');
+  t.addEventListener('click', () => { const o = n.classList.toggle('open'); t.setAttribute('aria-expanded', o); });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-160 -160 320 320" role="img" aria-label="Bagua: the eight trigrams in the Earlier Heaven arrangement">
+<polygon points="57.4,-138.6 138.6,-57.4 138.6,57.4 57.4,138.6 -57.4,138.6 -138.6,57.4 -138.6,-57.4 -57.4,-138.6" fill="#efe8d8" stroke="#1d1b18" stroke-width="2"/>
+<g transform="rotate(0)">
+<rect x="-26" y="-82" width="52" height="8" fill="#1d1b18"/>
+<rect x="-26" y="-96" width="52" height="8" fill="#1d1b18"/>
+<rect x="-26" y="-110" width="52" height="8" fill="#1d1b18"/>
+<text y="-130" text-anchor="middle" font-size="16" font-family="Noto Serif TC, serif" fill="#9e3324" transform="rotate(0 0 -130)">乾</text>
+</g>
+<g transform="rotate(45)">
+<rect x="-26" y="-82" width="22" height="8" fill="#1d1b18"/><rect x="4" y="-82" width="22" height="8" fill="#1d1b18"/>
+<rect x="-26" y="-96" width="52" height="8" fill="#1d1b18"/>
+<rect x="-26" y="-110" width="52" height="8" fill="#1d1b18"/>
+<text y="-130" text-anchor="middle" font-size="16" font-family="Noto Serif TC, serif" fill="#9e3324" transform="rotate(-45 0 -130)">巽</text>
+</g>
+<g transform="rotate(90)">
+<rect x="-26" y="-82" width="22" height="8" fill="#1d1b18"/><rect x="4" y="-82" width="22" height="8" fill="#1d1b18"/>
+<rect x="-26" y="-96" width="52" height="8" fill="#1d1b18"/>
+<rect x="-26" y="-110" width="22" height="8" fill="#1d1b18"/><rect x="4" y="-110" width="22" height="8" fill="#1d1b18"/>
+<text y="-130" text-anchor="middle" font-size="16" font-family="Noto Serif TC, serif" fill="#9e3324" transform="rotate(-90 0 -130)">坎</text>
+</g>
+<g transform="rotate(135)">
+<rect x="-26" y="-82" width="22" height="8" fill="#1d1b18"/><rect x="4" y="-82" width="22" height="8" fill="#1d1b18"/>
+<rect x="-26" y="-96" width="22" height="8" fill="#1d1b18"/><rect x="4" y="-96" width="22" height="8" fill="#1d1b18"/>
+<rect x="-26" y="-110" width="52" height="8" fill="#1d1b18"/>
+<text y="-130" text-anchor="middle" font-size="16" font-family="Noto Serif TC, serif" fill="#9e3324" transform="rotate(-135 0 -130)">艮</text>
+</g>
+<g transform="rotate(180)">
+<rect x="-26" y="-82" width="22" height="8" fill="#1d1b18"/><rect x="4" y="-82" width="22" height="8" fill="#1d1b18"/>
+<rect x="-26" y="-96" width="22" height="8" fill="#1d1b18"/><rect x="4" y="-96" width="22" height="8" fill="#1d1b18"/>
+<rect x="-26" y="-110" width="22" height="8" fill="#1d1b18"/><rect x="4" y="-110" width="22" height="8" fill="#1d1b18"/>
+<text y="-130" text-anchor="middle" font-size="16" font-family="Noto Serif TC, serif" fill="#9e3324" transform="rotate(-180 0 -130)">坤</text>
+</g>
+<g transform="rotate(225)">
+<rect x="-26" y="-82" width="52" height="8" fill="#1d1b18"/>
+<rect x="-26" y="-96" width="22" height="8" fill="#1d1b18"/><rect x="4" y="-96" width="22" height="8" fill="#1d1b18"/>
+<rect x="-26" y="-110" width="22" height="8" fill="#1d1b18"/><rect x="4" y="-110" width="22" height="8" fill="#1d1b18"/>
+<text y="-130" text-anchor="middle" font-size="16" font-family="Noto Serif TC, serif" fill="#9e3324" transform="rotate(-225 0 -130)">震</text>
+</g>
+<g transform="rotate(270)">
+<rect x="-26" y="-82" width="52" height="8" fill="#1d1b18"/>
+<rect x="-26" y="-96" width="22" height="8" fill="#1d1b18"/><rect x="4" y="-96" width="22" height="8" fill="#1d1b18"/>
+<rect x="-26" y="-110" width="52" height="8" fill="#1d1b18"/>
+<text y="-130" text-anchor="middle" font-size="16" font-family="Noto Serif TC, serif" fill="#9e3324" transform="rotate(-270 0 -130)">離</text>
+</g>
+<g transform="rotate(315)">
+<rect x="-26" y="-82" width="52" height="8" fill="#1d1b18"/>
+<rect x="-26" y="-96" width="52" height="8" fill="#1d1b18"/>
+<rect x="-26" y="-110" width="22" height="8" fill="#1d1b18"/><rect x="4" y="-110" width="22" height="8" fill="#1d1b18"/>
+<text y="-130" text-anchor="middle" font-size="16" font-family="Noto Serif TC, serif" fill="#9e3324" transform="rotate(-315 0 -130)">兌</text>
+</g>
+<g transform="scale(0.55)"><circle r="100" fill="#f4efe3" stroke="#1d1b18" stroke-width="3"/><path d="M0,-100 A100,100 0 0,1 0,100 A50,50 0 0,1 0,0 A50,50 0 0,0 0,-100 Z" fill="#1d1b18"/><circle cy="-50" r="14" fill="#1d1b18"/><circle cy="50" r="14" fill="#f4efe3"/></g></svg>
