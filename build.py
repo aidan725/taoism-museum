@@ -497,7 +497,7 @@ works = head("References", "Works Cited", "Sources in MLA format, followed by im
 </ol>
 
 <h2>Contribution note</h2>
-<p>My process throughout this project was very instructive. Taoism is an incredible religion, and I learned a lot. I first looked at the different symbols for Taoism and decided to make the artifact from the iconic yin and yang symbol representing peace and equality. Next, I designed the website and researched in order to have all the information I needed. Finally, I built the website and put the finishing touches on my artifact.</p>
+<p>My process throughout this project was very instructive. Taoism is an incredible religion, and I learned a lot. I first looked at the different symbols for Taoism and decided to make the artifact from the iconic yin and yang symbol representing balance. Next, I designed the website and researched in order to have all the information I needed. Finally, I built the website and put the finishing touches on my artifact.</p>
 </div>
 """
 page("works-cited.html", "Works Cited", works)
