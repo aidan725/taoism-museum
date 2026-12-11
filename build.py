@@ -120,7 +120,7 @@ home = f"""
       <p class="kicker">A digital exhibit · Culture in the Landscape</p>
       <h1>The Way <span class="accent-word">Through</span> the Land</h1>
       <p class="question">How does the Taoist idea of living in harmony with nature shape the places where people worship?</p>
-      <p class="byline">Curated by <span class="todo">[Your name]</span></p>
+      <p class="byline">Curated by Aidan Maxwell</p>
       <div class="cover-actions">
         <a class="btn" href="origins.html" data-magnet>Enter the exhibit</a>
         <a class="btn btn-ghost" href="#intro">Read the introduction</a>
@@ -451,20 +451,18 @@ artifact = head("Artifact", "The Student-Made Artifact",
                 "An original replica connected to the research in this exhibit.",
                 "器", "qì · object") + """
 <div class="prose">
-<p><span class="todo">Swap the two drawings below for photos of your object, and change the label so it matches what you made.</span></p>
-
-<figure class="pair">
-  <div class="photo-slot"><img src="images/bagua.svg" alt="Stand-in drawing of a bagua plaque until the artifact photo is added"><figcaption><span class="fig">Photo 1</span><span class="todo">Replace this drawing with a full view of your artifact.</span></figcaption></div>
-  <div class="photo-slot"><img src="images/taijitu.svg" alt="Stand-in drawing of the yin-yang center until the close-up photo is added"><figcaption><span class="fig">Photo 2</span><span class="todo">Replace this drawing with a close-up of one detail.</span></figcaption></div>
+<figure class="inset">
+  <img src="images/artifact-taijitu.jpg" alt="Hand-painted black and white yin-yang on a round board, with the characters 道, 陰, 陽, and 教 painted around the edge" loading="lazy">
+  <figcaption><span class="fig">Photo 1</span>The finished replica, painted by the curator.</figcaption>
 </figure>
 
 <div class="museum-label">
-  <p class="obj">Bagua Door Plaque</p>
-  <p class="meta">Student-created replica · cardboard, paint, and a small mirror · <span class="todo">[year]</span></p>
-  <p>This replica shows a bagua plaque, the eight-sided sign that many families hang above their front doors. Plaques like this are common on homes and shops in Taiwan, Hong Kong, and Singapore. The eight trigrams around the edge come from the <i>Book of Changes</i>, and the yin-yang in the center stands for balance. People believe the plaque turns away bad energy before it can enter the home. The design began in China, then traveled with migrants from Fujian and Guangdong to Taiwan and Southeast Asia through relocation diffusion. Today it marks Chinese neighborhoods around the world, so a small object on a doorway becomes part of the cultural landscape. The trigram order follows the "Earlier Heaven" arrangement.</p>
+  <p class="obj">Taijitu (Yin-Yang Symbol)</p>
+  <p class="meta">Student-created replica · paint on a round board · 2026</p>
+  <p>This replica shows the taijitu, the yin-yang symbol of Taoism. The dark half is yin, which stands for things that are cool, quiet, and resting. The light half is yang, which stands for things that are warm, bright, and active. Each half holds a dot of the other, because Taoists believe nothing is ever purely one or the other. The characters around the edge read 陰 (yin), 陽 (yang), and 道教 (Taoism). Priests wear the symbol on their robes, and it decorates Taoist temples in China, Taiwan, and Hong Kong. The symbol also spread to Korea through contact with China. There it changed from a religious sign into a national one, and since the 1880s a red-and-blue version has sat at the center of Korea's flag. This shows how diffusion can change what a symbol means as it moves to a new place.</p>
   <p class="src">Design informed by: Little, Stephen. <i>Taoism and the Arts of China</i>. Art Institute of Chicago, 2000.</p>
 </div>
-<p class="cite">Label word count: 118 words (the assignment asks for 100 to 150).</p>
+<p class="cite">Label word count: 143 words (the assignment asks for 100 to 150).</p>
 </div>
 """
 page("artifact.html", "The Artifact", artifact)
@@ -494,6 +492,7 @@ works = head("References", "Works Cited", "Sources in MLA format, followed by im
   <li>Zhang Lu. <i>Laozi Riding an Ox</i>. Ming dynasty. Wikimedia Commons, public domain, commons.wikimedia.org/wiki/File:Zhang_Lu-Laozi_Riding_an_Ox_(cropped).jpg.</li>
   <li>Unknown photographer. <i>Taoist Priests in White Cloud Temple, Beijing</i>. Qing dynasty. Wikimedia Commons, public domain, commons.wikimedia.org/wiki/File:Taoist_Priests_in_White_Cloud_Temple_Beijing_Qing_Dynasty.jpg.</li>
   <li><i>Flag of South Korea</i>. Wikimedia Commons, public domain, commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg.</li>
+  <li>Aidan Maxwell. <i>Taijitu replica</i>. 2026. Photograph by the curator.</li>
   <li>Map country outlines: Natural Earth, public domain, www.naturalearthdata.com.</li>
 </ol>
 
