@@ -458,7 +458,7 @@ artifact = head("Artifact", "The Student-Made Artifact",
 
 <div class="museum-label">
   <p class="obj">Taijitu (Yin-Yang Symbol)</p>
-  <p class="meta">Student-created replica · paint on a plastic plate · 2026</p>
+  <p class="meta">Student-created replica · paint · 2026</p>
   <p>This replica shows the taijitu, the yin-yang symbol of Taoism. The dark half is yin, which stands for things that are cool, quiet, and resting. The light half is yang, which stands for things that are warm, bright, and active. Each half holds a dot of the other, because Taoists believe nothing is ever purely one or the other. The characters around the edge read 陰 (yin), 陽 (yang), and 道教 (Taoism). Priests wear the symbol on their robes, and it decorates Taoist temples in China, Taiwan, and Hong Kong. The symbol also spread to Korea through contact with China. There it changed from a religious sign into a national one, and since the 1880s a red-and-blue version has sat at the center of Korea's flag. This shows how diffusion can change what a symbol means as it moves to a new place.</p>
   <p class="src">Design informed by: Little, Stephen. <i>Taoism and the Arts of China</i>. Art Institute of Chicago, 2000.</p>
 </div>
